@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T12:17:22.900883+01:00",
- "total": 39,
+ "generado": "2026-12-16T12:18:36.232995+01:00",
+ "total": 38,
  "eventos": [
   {
    "id": "193e14ddee84",
@@ -356,38 +356,6 @@
     "Networking"
    ],
    "imagen": "https://secure.meetupstatic.com/photos/event/b/9/e/7/highres_536267591.jpeg",
-   "fuentes": [
-    "Meetup – Negocios Valencia"
-   ],
-   "serie": null
-  },
-  {
-   "id": "2da93d907bb1",
-   "titulo": "Property Investor Networking Valencia | Investors, Developers & Agents",
-   "inicio": "2027-01-07T19:00:00+01:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "sin_hora": false,
-   "url": "https://www.meetup.com/propertydealnetwork/events/317107167/",
-   "descripcion": "Free monthly property investor networking in Valencia. Bring a deal, find capital, JV partners, agents, lenders and developers. 👉 Grab your FREE ticket here (required for entry): https://www.eventbrite.co.uk/e/property-deal-network-valencia-pdn-property-networking-event-tickets-1999810341565…",
-   "organizador": "Real Estate Investor Networking - Property Deal Network",
-   "lugar": "Café Berlín",
-   "direccion": "Carrer de Cadis, València, 46006",
-   "ciudad": "Valencia",
-   "provincia": "Valencia",
-   "modalidad": "presencial",
-   "gratis": true,
-   "precio": null,
-   "idioma": "en",
-   "temas": [
-    "Inteligencia artificial",
-    "Startups e inversión",
-    "Desarrollo de software"
-   ],
-   "formato": [
-    "Networking"
-   ],
-   "imagen": "https://secure.meetupstatic.com/photos/event/6/9/3/6/highres_536786934.jpeg",
    "fuentes": [
     "Meetup – Negocios Valencia"
    ],
