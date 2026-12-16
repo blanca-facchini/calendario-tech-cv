@@ -1,19 +1,10 @@
 <!--
-  BLOQUE PARA WORDPRESS
-  1. Edita la página del calendario (startupvalencia.org/calendar/).
+  BLOQUE PARA WORDPRESS (sin iframe: la agenda se integra en la página y usa sus tipografías)
+  1. Edita la página del calendario (startupvalencia.org/calendar/ y, si quieres, /es/calendario/).
   2. Borra el bloque del Google Calendar antiguo.
-  3. Añade un bloque "HTML personalizado" y pega todo lo que hay debajo de esta línea.
-  4. Cambia TU-USUARIO por tu usuario de GitHub (y el nombre del repositorio si lo cambiaste).
+  3. Añade un bloque "HTML personalizado" (o "Raw HTML" en el constructor de la web) y pega estas dos líneas.
+  La agenda sale en inglés o en español según el idioma de la página.
+  Opcional: data-form="https://…" en el div para el enlace del formulario «Envía tu evento».
 -->
-<iframe id="sv-agenda"
-        src="https://TU-USUARIO.github.io/calendario-tech-cv/?embed=1"
-        title="Agenda de eventos tech de la Comunitat Valenciana"
-        style="width:100%;border:0;min-height:900px;display:block"
-        loading="lazy"></iframe>
-<script>
-  window.addEventListener("message", function (e) {
-    if (e.data && e.data.tipo === "sv-agenda-altura") {
-      document.getElementById("sv-agenda").style.height = e.data.altura + "px";
-    }
-  });
-</script>
+<div id="sv-agenda"></div>
+<script src="https://blanca-facchini.github.io/calendario-tech-cv/agenda.js" defer></script>

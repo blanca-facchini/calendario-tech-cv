@@ -49,8 +49,8 @@ quita duplicados y eventos pasados; y lo publica en una web que se incrusta en s
 ### 5. Ponerla en la web de Startup Valencia
 1. En WordPress, edita la página **Calendar**.
 2. Borra el bloque del Google Calendar antiguo.
-3. Añade un bloque **HTML personalizado** y pega el contenido de `bloque-wordpress.html`,
-   cambiando `TU-USUARIO` por vuestro usuario de GitHub.
+3. Añade un bloque **HTML personalizado** y pega las dos líneas de `bloque-wordpress.html`.
+   La agenda se integra en la página (sin iframe), usa sus tipografías y sale en inglés o en español según la página.
 4. Actualiza la página. Listo.
 
 ### 6. (Opcional) Clasificación con IA
@@ -86,7 +86,7 @@ y pulsa **Commit changes**. La agenda se regenera sola en un par de minutos.
 Añádelo a la lista `excluir:` al final de `sources.yaml` (ahí están los competidores de VDS).
 
 ### Cambiar el formulario «Envía tu evento»
-En `web/index.html`, busca `formularioEnvio` y pon el enlace de vuestro formulario (Google Forms, Typeform…).
+Añade `data-form="https://…"` al `<div id="sv-agenda">` del bloque de WordPress con el enlace de vuestro formulario.
 
 ### Actualizar a mano
 **Actions → Actualizar agenda → Run workflow.**
@@ -102,7 +102,8 @@ En `web/index.html`, busca `formularioEnvio` y pon el enlace de vuestro formular
 | `scraper/clasificar.py` | Provincia y ciudad, temáticas, idioma, filtro tech y clasificación con IA. |
 | `scraper/main.py` | Junta todo: filtra pasados, quita duplicados y genera los archivos de `data/`. |
 | `scraper/comprobar.py` | Revisa que todas las fuentes funcionan (si no, GitHub envía el email). |
-| `web/index.html` | El panel: filtros, etiquetas, guardados, añadir al calendario, suscripción. |
+| `web/agenda.js` | El panel que se inserta en la web: filtros, etiquetas, guardados, añadir al calendario, suscripción, ES/EN. |
+| `web/index.html` | Página independiente con el panel (por si se quiere enlazar fuera de la web). |
 | `data/events.json` | Los eventos publicados (se regenera cada día). |
 | `data/events.ics` | El mismo calendario para suscribirse desde Google Calendar, Apple u Outlook. |
 | `data/estado.json` | Cómo fue la última lectura de cada fuente. |
