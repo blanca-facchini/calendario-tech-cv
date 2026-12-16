@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T12:27:55.579693+01:00",
+ "generado": "2026-12-16T12:29:12.469063+01:00",
  "fuentes": [
   {
    "nombre": "Calendario de Startup Valencia",
@@ -8,7 +8,7 @@
    "eventos": 17,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Luma – Valencia",
@@ -17,7 +17,7 @@
    "eventos": 16,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Luma – Alicante",
@@ -26,7 +26,7 @@
    "eventos": 3,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Luma – Castellón",
@@ -35,7 +35,7 @@
    "eventos": 1,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Cowork Up Events",
@@ -43,7 +43,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -53,7 +53,7 @@
    "eventos": 2,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Meetup – Negocios Valencia",
@@ -62,7 +62,7 @@
    "eventos": 11,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Meetup – Tecnología Alicante",
@@ -71,7 +71,7 @@
    "eventos": 1,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Meetup – Negocios Alicante",
@@ -80,7 +80,7 @@
    "eventos": 3,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Meetup – Tecnología Castellón",
@@ -88,7 +88,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -97,7 +97,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -106,7 +106,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -115,7 +115,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -124,7 +124,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -133,7 +133,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -142,7 +142,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -151,7 +151,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -161,7 +161,7 @@
    "eventos": 1,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Hackerspace Valencia",
@@ -170,7 +170,7 @@
    "eventos": 1,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Alicante Tech Vibes",
@@ -179,7 +179,7 @@
    "eventos": 3,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Eventbrite – Ciencia y tecnología Valencia",
@@ -188,7 +188,7 @@
    "eventos": 7,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Eventbrite – Negocios Valencia",
@@ -197,7 +197,7 @@
    "eventos": 8,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Eventbrite – Ciencia y tecnología Alicante",
@@ -206,7 +206,7 @@
    "eventos": 5,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Eventbrite – Ciencia y tecnología Castellón",
@@ -215,7 +215,7 @@
    "eventos": 6,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "dev.events – Valencia",
@@ -224,15 +224,15 @@
    "eventos": 9,
    "error": null,
    "dias_sin_eventos": 0,
-   "ultima_vez_con_eventos": "2026-12-16T12:27:55.579693+01:00"
+   "ultima_vez_con_eventos": "2026-12-16T12:29:12.469063+01:00"
   },
   {
    "nombre": "Distrito Digital CV",
    "tipo": "web",
-   "ok": true,
+   "ok": false,
    "eventos": 0,
-   "error": null,
-   "dias_sin_eventos": 4,
+   "error": "No se pudo leer https://distritodigitalcv.es/agenda/: HTTPSConnectionPool(host='distritodigitalcv.es', port=443): Max retries exceeded with url: /agenda/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   },
   {
@@ -241,7 +241,7 @@
    "ok": true,
    "eventos": 0,
    "error": null,
-   "dias_sin_eventos": 4,
+   "dias_sin_eventos": 5,
    "ultima_vez_con_eventos": null
   }
  ]
