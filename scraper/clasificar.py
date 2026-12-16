@@ -172,6 +172,8 @@ def temas_y_formatos(titulo: str, descripcion: str, organizador: str = "", lugar
     formatos = [f for f, pats in FORMATOS.items() if _coinciden(pats, t) or _coinciden(pats, d[:400])]
     neg_t, neg_d = _coinciden(NEGATIVAS, t), _coinciden(NEGATIVAS, d)
     puntos -= 6 * neg_t + 2 * neg_d
+    if neg_t:
+        puntos = min(puntos, -1)  # una palabra negativa en el título descarta el evento (salvo fuentes de confianza alta)
     # "Tecnología e innovación" es genérico: solo si no hay otro tema más concreto
     if len(temas) > 1 and "Tecnología e innovación" in temas:
         temas.remove("Tecnología e innovación")
