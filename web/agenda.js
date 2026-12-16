@@ -290,7 +290,6 @@
         (e.descripcion ? '<p class="sva-desc">' + esc(e.descripcion) + "</p>" : "") +
         '<div class="sva-meta"><span>' + I.reloj + hora + "</span>" + lugar + (e.organizador ? "<span>" + I.org + esc(e.organizador) + "</span>" : "") + "</div>" +
         '<div class="sva-etqs">' + precio + (e.modalidad === "online" ? '<span class="sva-etq o">' + t.online + "</span>" : "") + (e.idioma === "en" && lang === "es" ? '<span class="sva-etq en">En inglés</span>' : "") +
-        (e.idioma === "es" && lang === "en" ? '<span class="sva-etq en">In Spanish</span>' : "") +
         (e.temas || []).map(function (x) { return '<button type="button" class="sva-etq" data-tema="' + esc(x) + '">' + esc(tema(x)) + "</button>"; }).join("") + serie + "</div></div>" +
         '<div class="sva-acc"><div class="sva-iconos">' +
         '<button type="button" class="sva-ico" data-guardar="' + e.id + '" aria-pressed="' + g + '" title="' + (g ? t.quitarGuardado : t.guardar) + '" aria-label="' + t.guardar + '">' + I.estrella + "</button>" +
