@@ -42,15 +42,6 @@ LOCATION:Innsomnia Group\, Valencia
 URL:https://ceeivalencia.emprenemjunts.es/?op=14&n=27558
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:eXpgo & Masterclass IA
-DTSTART;TZID="UTC+01:00":20261216T100000
-DTEND;TZID="UTC+01:00":20261216T140000
-UID:d66c304b2367@startupvalencia.org
-DESCRIPTION:\n\nhttps://luma.com/kg1lffep
-LOCATION:The Terminal Hub\, Valencia
-URL:https://luma.com/kg1lffep
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Foro de Inversión de Angels
 DTSTART;TZID="UTC+01:00":20261216T170000
 DTEND;TZID="UTC+01:00":20261216T183000
@@ -115,16 +106,6 @@ LOCATION:Pl. d'Amèrica\, 2\, Valencia
 URL:https://www.meetup.com/awakatech/events/317670829/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Coworking Day @Miksi
-DTSTART;TZID="UTC+01:00":20261218T110000
-DTEND;TZID="UTC+01:00":20261218T130000
-UID:f3be53ee406f@startupvalencia.org
-DESCRIPTION:📍 Miksi 💻 Free coworking — just a €5 minimum spend 
- ☕️\n\nhttps://www.meetup.com/nomadwayapp/events/317679276/
-LOCATION:MIKSI Social Work Cafe\, Valencia
-URL:https://www.meetup.com/nomadwayapp/events/317679276/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Founders Running Club :: Valencia
 DTSTART;TZID="UTC+01:00":20261219T090000
 DTEND;TZID="UTC+01:00":20261219T113000
@@ -143,16 +124,6 @@ DESCRIPTION:Chill with fellow digital nomads and expats while diving into
 LOCATION:MR Cafe\, Valencia
 URL:https://www.eventbrite.es/e/tuesday-artificial-intelligence-talks-for-
  digital-nomads-expats-tickets-2006071345396
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Free coworking session
-DTSTART;TZID="UTC+01:00":20261222T113000
-DTEND;TZID="UTC+01:00":20261222T133000
-UID:31cbfbce9620@startupvalencia.org
-DESCRIPTION:Coworking Sessions! Work. Connect. Grow Join us and get things
-  done together!\n\nhttps://www.meetup.com/nomadwayapp/events/317670434/
-LOCATION:Santander Work Café\, Valencia
-URL:https://www.meetup.com/nomadwayapp/events/317670434/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Martes de puertas abiertas
@@ -181,17 +152,6 @@ DESCRIPTION:Valencia Founders Brunch is an intimate monthly brunch for fou
  04968/
 LOCATION:La Inocente - Healthy Restaurant\, Valencia
 URL:https://www.meetup.com/valencia-entrepreneurs/events/317604968/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AI и психотерапия: как жаловаться чат
- у GPT правильно.
-DTSTART;VALUE=DATE:20261229
-UID:70a5905fafc9@startupvalencia.org
-DESCRIPTION:Яна Шерова-Игнатьева практикующи
- й психоаналитик и преподаватель\n\nhttps://www
- .eventbrite.com/e/ai-gpt-tickets-2006248055942
-LOCATION:Art Hub LaCottora\, Valencia
-URL:https://www.eventbrite.com/e/ai-gpt-tickets-2006248055942
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Property Investor Networking Valencia | Investors\, Developers & A
@@ -251,9 +211,19 @@ LOCATION:Lanzadera\, Valencia
 URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:AI-Native SDLC: de señales a prod!
+DTSTART;VALUE=DATE:20270125
+UID:6fa1c2079f5f@startupvalencia.org
+DESCRIPTION:Ven a descubrir cómo llevar tus proyectos AI desde la idea ha
+ sta la producción sin complicaciones.\n\nhttps://www.eventbrite.es/e/ai-n
+ ative-sdlc-de-senales-a-prod-tickets-2004446539558
+LOCATION:ULab\, Alicante
+URL:https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2
+ 004446539558
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:GenAI Workshop Fest
-DTSTART;TZID="UTC+01:00":20270204T010000
-DTEND;TZID="UTC+01:00":20270205T010000
+DTSTART;VALUE=DATE:20270204
 UID:b34e3aab1cbd@startupvalencia.org
 DESCRIPTION:Tech masterclass in Valencia\, Spain\n\nhttps://dev.events/con
  ferences/gen-ai-workshop-fest-wjpwpqj7
@@ -276,8 +246,7 @@ URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Powerplatform Bootcamp - Valencia 2027
-DTSTART;TZID="UTC+01:00":20270219T010000
-DTEND;TZID="UTC+01:00":20270220T010000
+DTSTART;VALUE=DATE:20270219
 UID:bf3ae8091be9@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
  erences/powerplatform-bootcamp-valencia-2027-6b0iiuz4
@@ -313,8 +282,7 @@ URL:https://luma.com/spacexai-yc1v
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Global AI Bootcamp 2027 Valencia
-DTSTART;TZID="UTC+01:00":20270306T010000
-DTEND;TZID="UTC+01:00":20270306T010000
+DTSTART;VALUE=DATE:20270306
 UID:a80202fc75a5@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
  erences/global-ai-bootcamp-2027-valencia-7ymrqmdi
@@ -324,8 +292,7 @@ URL:https://dev.events/conferences/global-ai-bootcamp-2027-valencia-7ymrqm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:INTED
-DTSTART;TZID="UTC+01:00":20270309T010000
-DTEND;TZID="UTC+01:00":20270311T010000
+DTSTART;VALUE=DATE:20270309
 UID:d48909b23363@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain and Online\n\nhttps://dev.
  events/conferences/inted-gzjoi-hd
@@ -362,8 +329,7 @@ URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GenAI Summit EU
-DTSTART;TZID="UTC+02:00":20270413T020000
-DTEND;TZID="UTC+02:00":20270414T020000
+DTSTART;VALUE=DATE:20270413
 UID:da1a81da0e56@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
  erences/gen-ai-summit-eu-h-idgnc7
@@ -386,8 +352,7 @@ URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Spring I/O 2027
-DTSTART;TZID="UTC+02:00":20270428T020000
-DTEND;TZID="UTC+02:00":20270430T020000
+DTSTART;VALUE=DATE:20270428
 UID:d0db2d57cf9f@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
  erences/spring-i-o-2027-jf4qaglb
@@ -410,8 +375,7 @@ URL:https://www.angelscapital.es/foro-de-inversion-de-angels/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Principal Dev – Masterclass for Tech Leads
-DTSTART;TZID="UTC+02:00":20270520T020000
-DTEND;TZID="UTC+02:00":20270521T020000
+DTSTART;VALUE=DATE:20270520
 UID:45a2fea49d3e@startupvalencia.org
 DESCRIPTION:Tech masterclass Online\n\nhttps://dev.events/conferences/prin
  cipal-developer-online-5-2022
@@ -420,8 +384,7 @@ URL:https://dev.events/conferences/principal-developer-online-5-2022
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Drupal Developer Days Valencia 2027
-DTSTART;TZID="UTC+02:00":20270525T020000
-DTEND;TZID="UTC+02:00":20270529T020000
+DTSTART;VALUE=DATE:20270525
 UID:dd8a2d81fd10@startupvalencia.org
 DESCRIPTION:Tech conference in Valencia\, Spain\n\nhttps://dev.events/conf
  erences/drupal-developer-days-valencia-2027-0zi1jeha
