@@ -1,0 +1,19 @@
+<!--
+  BLOQUE PARA WORDPRESS
+  1. Edita la página del calendario (startupvalencia.org/calendar/).
+  2. Borra el bloque del Google Calendar antiguo.
+  3. Añade un bloque "HTML personalizado" y pega todo lo que hay debajo de esta línea.
+  4. Cambia TU-USUARIO por tu usuario de GitHub (y el nombre del repositorio si lo cambiaste).
+-->
+<iframe id="sv-agenda"
+        src="https://TU-USUARIO.github.io/calendario-tech-cv/?embed=1"
+        title="Agenda de eventos tech de la Comunitat Valenciana"
+        style="width:100%;border:0;min-height:900px;display:block"
+        loading="lazy"></iframe>
+<script>
+  window.addEventListener("message", function (e) {
+    if (e.data && e.data.tipo === "sv-agenda-altura") {
+      document.getElementById("sv-agenda").style.height = e.data.altura + "px";
+    }
+  });
+</script>

@@ -1,0 +1,366 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Startup Valencia//Calendario tech Comunitat Valenciana//ES
+X-WR-CALNAME:Eventos tech · Comunitat Valenciana
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+SUMMARY:CONNECT‿Point #10
+DTSTART;TZID="UTC+01:00":20261215T190000
+DTEND;TZID="UTC+01:00":20261215T210000
+UID:7232f248cc4d@startupvalencia.org
+DESCRIPTION:\n\nhttps://luma.com/8g3es8dd
+LOCATION:Potal’\, Valencia
+URL:https://luma.com/8g3es8dd
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:QA Breakfast Valencia
+DTSTART;VALUE=DATE:20261216
+UID:484c8747f395@startupvalencia.org
+DESCRIPTION:QA Breakfasts are regular bi-weekly morning meetups for Softwa
+ re Engineers and anyone connected to software development to share knowled
+ ge\n\nhttps://www.eventbrite.com/e/qa-breakfast-valencia-tickets-200428275
+ 1664
+LOCATION:RingCentral - Valencia\, Valencia
+URL:https://www.eventbrite.com/e/qa-breakfast-valencia-tickets-20042827516
+ 64
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EDOS 2026: València acoge la cumbre europea de operadores de dron
+ es y nuevas tecnologías
+DTSTART;TZID="UTC+01:00":20261216T090000
+DTEND;TZID="UTC+01:00":20261216T140000
+UID:193e14ddee84@startupvalencia.org
+DESCRIPTION:Los próximos 16 y 17 de diciembre de 2026\, Feria Valencia ac
+ ogerá el European Drone Operators Summit.\n\nhttps://europeandroneoperato
+ rsummit.com/entradas
+LOCATION:Feria Valencia\, Valencia
+URL:https://europeandroneoperatorsummit.com/entradas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Whales AI en Criscolor
+DTSTART;TZID="UTC+01:00":20261216T093000
+DTEND;TZID="UTC+01:00":20261216T133000
+UID:98145f01eb5c@startupvalencia.org
+DESCRIPTION:\n\nhttps://luma.com/d851925e
+LOCATION:Paterna
+URL:https://luma.com/d851925e
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Horizonte Tech 2026
+DTSTART;TZID="UTC+01:00":20261216T100000
+DTEND;TZID="UTC+01:00":20261216T133000
+UID:1c01ca7533ba@startupvalencia.org
+DESCRIPTION:Veremos usos de tecnología (que desconocíamos) aplicados a l
+ as startups. Desde cómo se usa la IA en el fútbol .\n\nhttps://ceeivalen
+ cia.emprenemjunts.es/?op=14&n=27558
+LOCATION:Innsomnia Group\, Valencia
+URL:https://ceeivalencia.emprenemjunts.es/?op=14&n=27558
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+01:00":20261216T170000
+DTEND;TZID="UTC+01:00":20261216T183000
+UID:a99f5f508f8e@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Entrepreneur Rooftop Bar Networking
+DTSTART;TZID="UTC+01:00":20261216T200000
+DTEND;TZID="UTC+01:00":20261216T220000
+UID:7728422b6d27@startupvalencia.org
+DESCRIPTION:Hello fellow Valencia Entrepreneurs! We will be hosting a netw
+ orking event this week at the amazing Palau Alameda. For founders and star
+ tup people.\n\nhttps://www.meetup.com/valencia-entrepreneurs/events/317597
+ 386/
+LOCATION:Palau Alameda\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/317597386/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vibrant Networking for Entrepreneurs & Digital Nomads
+DTSTART;VALUE=DATE:20261217
+UID:c5b82d8fbbc7@startupvalencia.org
+DESCRIPTION:Join us for a lively networking event where entrepreneurs and 
+ digital nomads come together to share ideas and make connections!\n\nhttps
+ ://www.eventbrite.es/e/vibrant-networking-for-entrepreneurs-digital-nomads
+ -tickets-1759760173049
+LOCATION:Pub Slavia Valencia\, Valencia
+URL:https://www.eventbrite.es/e/vibrant-networking-for-entrepreneurs-digit
+ al-nomads-tickets-1759760173049
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Automatiza tu presencia digital
+DTSTART;TZID="UTC+01:00":20261217T183000
+DTEND;TZID="UTC+01:00":20261217T203000
+UID:641495579c80@startupvalencia.org
+DESCRIPTION:\n\nhttps://luma.com/94q58p9q
+LOCATION:CISMA\, Valencia
+URL:https://luma.com/94q58p9q
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Investing in AI Stocks: Too Late\, or Is Now The Time?
+DTSTART;TZID="UTC+01:00":20261217T183000
+DTEND;TZID="UTC+01:00":20261217T203000
+UID:e64e3e7190ec@startupvalencia.org
+DESCRIPTION:Artificial Intelligence has been the driving theme for stock m
+ arket returns for the last 4 years.\n\nhttps://www.meetup.com/finance-vale
+ ncia/events/317657560/
+LOCATION:ExpresHub coworking\, Valencia
+URL:https://www.meetup.com/finance-valencia/events/317657560/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Awakatech #31 | Lo que guardan los sistemas y las palabras
+DTSTART;TZID="UTC+01:00":20261217T184500
+DTEND;TZID="UTC+01:00":20261217T204500
+UID:aa6f99eada4c@startupvalencia.org
+DESCRIPTION:¡Cerramos 2026 por todo lo alto con la última edición de Aw
+ akatech del año! Charlas sobre tecnología\, sistemas y desarrollo de sof
+ tware.\n\nhttps://www.meetup.com/awakatech/events/317670829/
+LOCATION:Pl. d'Amèrica\, 2\, Valencia
+URL:https://www.meetup.com/awakatech/events/317670829/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Martes de puertas abiertas
+DTSTART;TZID="UTC+01:00":20261222T183000
+DTEND;TZID="UTC+01:00":20261222T203000
+UID:98a59b3a5a9a@startupvalencia.org
+DESCRIPTION:Los martes cada 2 semanas\, el Hackerspace Valencia celebra su
+  jornada de puertas abiertas donde los socios se reúnen para trabajar en 
+ diferentes proyectos de electrónica\, impresión 3D y software.\n\nhttps:
+ //www.meetup.com/hackerspace-valencia/events/317726388/
+LOCATION:Hackerspace Valencia\, Valencia
+URL:https://www.meetup.com/hackerspace-valencia/events/317726388/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Valencia Founders Brunch
+DTSTART;TZID="UTC+01:00":20261226T110000
+DTEND;TZID="UTC+01:00":20261226T130000
+UID:8ab0f03e86c0@startupvalencia.org
+DESCRIPTION:Valencia Founders Brunch is an intimate monthly brunch for fou
+ nders who are actively building and growing a business.\n\nhttps://www.mee
+ tup.com/valencia-entrepreneurs/events/317604968/
+LOCATION:La Inocente - Healthy Restaurant\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/317604968/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HUSTLE Valencia Entrepreneur Networking Event
+DTSTART;VALUE=DATE:20270107
+UID:f285107415ac@startupvalencia.org
+DESCRIPTION:HUSTLE Entrepreneur Networking Event for founders and business
+  owners.\n\nhttps://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-ne
+ tworking-event-tickets-2000057226003
+LOCATION:Café Berlín\, Valencia
+URL:https://www.eventbrite.co.uk/e/hustle-valencia-entrepreneur-networking
+ -event-tickets-2000057226003
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Co-working Brunch for Founders
+DTSTART;TZID="UTC+01:00":20270109T110000
+DTEND;TZID="UTC+01:00":20270109T130000
+UID:aa1f69f1a598@startupvalencia.org
+DESCRIPTION:Welcome to the tastiest co-working session in Valencia for fou
+ nders! This event is not for people trying to figure out if they want to b
+ ecome an entrepreneur.\n\nhttps://www.meetup.com/valencia-entrepreneurs/ev
+ ents/317347244/
+LOCATION:La Inocente - Gastrobar\, Valencia
+URL:https://www.meetup.com/valencia-entrepreneurs/events/317347244/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Connect: Valencia
+DTSTART;VALUE=DATE:20270120
+UID:22aa3cd4c99f@startupvalencia.org
+DESCRIPTION:Tu startup tiene una historia que contar. Nosotros te conectam
+ os con quienes pueden escucharla.\n\nhttps://www.eventbrite.com/e/connect-
+ valencia-tickets-2004028071910
+LOCATION:Innsomnia Group\, Valencia
+URL:https://www.eventbrite.com/e/connect-valencia-tickets-2004028071910
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+01:00":20270120T170000
+DTEND;TZID="UTC+01:00":20270120T183000
+UID:2aa6e8e46e43@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI-Native SDLC: de señales a prod!
+DTSTART;VALUE=DATE:20270125
+UID:6fa1c2079f5f@startupvalencia.org
+DESCRIPTION:Ven a descubrir cómo llevar tus proyectos AI desde la idea ha
+ sta la producción sin complicaciones.\n\nhttps://www.eventbrite.es/e/ai-n
+ ative-sdlc-de-senales-a-prod-tickets-2004446539558
+LOCATION:ULab\, Alicante
+URL:https://www.eventbrite.es/e/ai-native-sdlc-de-senales-a-prod-tickets-2
+ 004446539558
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+01:00":20270217T170000
+DTEND;TZID="UTC+01:00":20270217T183000
+UID:2bacae9491e9@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Global Power Platform Bootcamp 2027 | Alicante
+DTSTART;VALUE=DATE:20270220
+UID:4375552b1767@startupvalencia.org
+DESCRIPTION:¡Ya está aquí la 8ª edición de Power Platform Bootcamp Al
+ icante! Aprende y mejora en Microsoft Power Platform con expertos del sect
+ or.\n\nhttps://www.eventbrite.es/e/global-power-platform-bootcamp-2027-ali
+ cante-tickets-2003347099102
+LOCATION:Parque Científico de Alicante\, San Vicente del Raspeig
+URL:https://www.eventbrite.es/e/global-power-platform-bootcamp-2027-alican
+ te-tickets-2003347099102
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Global Power Platform Bootcamp & Global AI Bootcamp - Castellón 2
+ 027
+DTSTART;VALUE=DATE:20270220
+UID:4525fe136f98@startupvalencia.org
+DESCRIPTION:Vente al Global Power Platform Bootcamp & Global AI Bootcamp 2
+ 027 en Castellón. Con mucha diversión y más conocimiento.\n\nhttps://ww
+ w.eventbrite.es/e/entradas-global-power-platform-bootcamp-global-ai-bootca
+ mp-castellon-2027-2004278286308
+LOCATION:Espaitec 2\, Castellón
+URL:https://www.eventbrite.es/e/entradas-global-power-platform-bootcamp-gl
+ obal-ai-bootcamp-castellon-2027-2004278286308
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grok Build Hackathon Alicante
+DTSTART;TZID="UTC+01:00":20270220T150000
+DTEND;TZID="UTC+01:00":20270220T190000
+UID:28171b252655@startupvalencia.org
+DESCRIPTION:\n\nhttps://luma.com/spacexai-yc1v
+LOCATION:ULab\, Alicante
+URL:https://luma.com/spacexai-yc1v
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Horizonte Tech\, Innovation DAY
+DTSTART;TZID="UTC+01:00":20270315T090000
+DTEND;TZID="UTC+01:00":20270315T140000
+UID:1014b57b6871@startupvalencia.org
+DESCRIPTION:Un encuentro dedicado a la innovación que tiene como objetivo
+  mostrar cómo el conocimiento y la tecnología se convierten en solucione
+ s.\n\nhttps://ceeielche.emprenemjunts.es/?op=14&n=27691
+LOCATION:Huerto del Gato\, Alicante
+URL:https://ceeielche.emprenemjunts.es/?op=14&n=27691
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+01:00":20270317T170000
+DTEND;TZID="UTC+01:00":20270317T183000
+UID:357666ce2a16@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+02:00":20270421T170000
+DTEND;TZID="UTC+02:00":20270421T183000
+UID:4c4d3ad2d889@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+02:00":20270519T170000
+DTEND;TZID="UTC+02:00":20270519T183000
+UID:b3e22ad85bbd@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+02:00":20270616T170000
+DTEND;TZID="UTC+02:00":20270616T183000
+UID:d4a194a0293c@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Startup Valencia 10th Anniversary
+DTSTART;TZID="UTC+02:00":20270617T190000
+DTEND;TZID="UTC+02:00":20270617T220000
+UID:197c12889021@startupvalencia.org
+DESCRIPTION:
+LOCATION:Base 2\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+02:00":20270721T170000
+DTEND;TZID="UTC+02:00":20270721T183000
+UID:400998b43fdb@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+02:00":20270818T170000
+DTEND;TZID="UTC+02:00":20270818T183000
+UID:c2369bc7ce92@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+02:00":20270915T170000
+DTEND;TZID="UTC+02:00":20270915T183000
+UID:f3382f0578a0@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+02:00":20271020T170000
+DTEND;TZID="UTC+02:00":20271020T183000
+UID:d31e489b6904@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foro de Inversión de Angels
+DTSTART;TZID="UTC+01:00":20271117T170000
+DTEND;TZID="UTC+01:00":20271117T183000
+UID:9fdbf01e2629@startupvalencia.org
+DESCRIPTION:El Foro de Inversión de Angels es una cita de inversión mens
+ ual y gratuita. Un comité de inversión profesional selecciona 5 startups
+  de Lanzadera para presentar sus empresas y necesidades. Se celebra el ter
+ cer miércoles de cada mes.
+LOCATION:Lanzadera\, Valencia
+END:VEVENT
+END:VCALENDAR

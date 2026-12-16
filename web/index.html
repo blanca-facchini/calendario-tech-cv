@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventos tech en la Comunitat Valenciana · Startup Valencia</title>
+<meta name="description" content="Agenda de eventos de tecnología, startups e innovación en Valencia, Alicante y Castellón. Se actualiza cada día.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --negro:#0a0a0a; --tinta:#1d1d1f; --gris:#6b6b70; --gris-claro:#a1a1a6; --linea:#e7e7e9; --fondo:#fafafa; --blanco:#fff;
+    --azul:#014eaa; --azul-vivo:#318fff; --azul-suave:#eaf2ff;
+    --radio:16px; --pill:999px;
+    --titulos:"Aeonik Pro","Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    --texto:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--fondo);color:var(--tinta);font-family:var(--texto);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  button,input,select{font:inherit;color:inherit}
+  .envoltorio{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* Cabecera */
+  .cabecera{background:var(--negro);color:#fff}
+  .cabecera .envoltorio{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+  .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .logo img{height:30px;display:block;filter:invert(1)}
+  .logo span{font-family:var(--titulos);font-weight:500;letter-spacing:.02em;font-size:14px;color:#cfcfd4;border-left:1px solid #333;padding-left:12px;text-transform:uppercase}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:var(--pill);padding:10px 18px;font-weight:600;font-size:14px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+  .btn-azul{background:var(--azul);color:#fff}
+  .btn-azul:hover{background:#003f8c}
+  .btn-borde{border-color:var(--linea);background:#fff;color:var(--tinta)}
+  .btn-borde:hover{border-color:var(--tinta)}
+  .btn-oscuro{border-color:#3a3a3c;color:#fff;background:transparent}
+  .btn-oscuro:hover{border-color:#fff}
+  .btn svg{width:16px;height:16px}
+
+  /* Portada */
+  .portada{background:var(--negro);color:#fff;padding:36px 0 44px}
+  .portada h1{font-family:var(--titulos);font-weight:500;text-transform:uppercase;font-size:clamp(34px,6vw,64px);line-height:.98;letter-spacing:-.01em;margin:0 0 16px;max-width:820px}
+  .portada h1 em{font-style:normal;color:var(--azul-vivo)}
+  .portada p{margin:0;color:#b8b8bd;font-size:17px;max-width:620px}
+  .portada .meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .vivo{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#b8b8bd}
+  .vivo i{width:8px;height:8px;border-radius:50%;background:#34c759;box-shadow:0 0 0 4px rgba(52,199,89,.18)}
+
+  /* Filtros */
+  .filtros{position:sticky;top:0;z-index:10;background:rgba(250,250,250,.92);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--linea)}
+  .filtros .envoltorio{padding-top:14px;padding-bottom:12px}
+  .fila{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .buscador{flex:1 1 200px;position:relative}
+  .buscador input{width:100%;border:1.5px solid var(--linea);background:#fff;border-radius:var(--pill);padding:11px 16px 11px 42px;outline:none}
+  .buscador input:focus{border-color:var(--azul)}
+  .buscador svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--gris)}
+  .selector{appearance:none;border:1.5px solid var(--linea);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%236b6b70' stroke-width='1.8'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;border-radius:var(--pill);padding:10px 36px 10px 16px;cursor:pointer;outline:none;font-weight:500;font-size:14px}
+  .selector:focus,.selector.activo{border-color:var(--azul)}
+  .selector.activo{background-color:var(--azul-suave);color:var(--azul)}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1.5px solid var(--linea);background:#fff;border-radius:var(--pill);padding:7px 14px;font-size:13px;font-weight:600;cursor:pointer;color:var(--tinta)}
+  .chip:hover{border-color:var(--tinta)}
+  .chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+  .chip.chip-azul[aria-pressed="true"]{background:var(--azul);border-color:var(--azul)}
+
+  /* Pestañas */
+  .barra{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 6px;flex-wrap:wrap}
+  .pestanas{display:flex;gap:4px;background:#efeff1;border-radius:var(--pill);padding:4px}
+  .pestana{border:0;background:transparent;border-radius:var(--pill);padding:8px 16px;font-weight:600;font-size:14px;cursor:pointer;color:var(--gris)}
+  .pestana[aria-selected="true"]{background:#fff;color:var(--tinta);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .pestana b{font-weight:700;color:var(--azul);margin-left:4px}
+  .resumen{color:var(--gris);font-size:14px}
+  .limpiar{background:none;border:0;color:var(--azul);font-weight:600;cursor:pointer;font-size:14px;padding:0;margin-left:8px}
+
+  /* Lista */
+  .dia{margin-top:28px}
+  .dia h2{font-family:var(--titulos);font-weight:500;text-transform:uppercase;font-size:15px;letter-spacing:.06em;margin:0 0 12px;display:flex;align-items:baseline;gap:10px}
+  .dia h2 small{font-family:var(--texto);text-transform:none;letter-spacing:0;font-weight:500;color:var(--gris);font-size:13px}
+  .evento{display:grid;grid-template-columns:76px 1fr auto;gap:18px;background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:18px;margin-bottom:10px;transition:border-color .15s,box-shadow .15s}
+  .evento:hover{border-color:#cfcfd4;box-shadow:0 6px 24px rgba(0,0,0,.05)}
+  .fecha{border-radius:12px;background:var(--fondo);border:1px solid var(--linea);text-align:center;padding:8px 4px;align-self:start}
+  .fecha .mes{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--azul)}
+  .fecha .num{font-family:var(--titulos);font-size:28px;font-weight:500;line-height:1.05}
+  .fecha .hora{font-size:12px;color:var(--gris);font-weight:600;margin-top:2px}
+  .cuerpo{min-width:0}
+  .cuerpo h3{margin:0 0 4px;font-size:18px;line-height:1.3;font-weight:700}
+  .cuerpo h3 a{text-decoration:none}
+  .cuerpo h3 a:hover{color:var(--azul)}
+  .linea-meta{color:var(--gris);font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
+  .linea-meta span{display:inline-flex;align-items:center;gap:5px}
+  .linea-meta svg{width:14px;height:14px;flex:none}
+  .desc{color:#47474c;font-size:14px;margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .etiquetas{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .etq{font-size:12px;font-weight:600;border-radius:var(--pill);padding:4px 10px;background:#f2f2f4;color:#3a3a3e;border:0;cursor:pointer}
+  .etq:hover{background:#e6e6ea}
+  .etq.gratis{background:#e7f8ec;color:#137a35;cursor:default}
+  .etq.pago{background:#fff4e5;color:#9a5b00;cursor:default}
+  .etq.online{background:var(--azul-suave);color:var(--azul);cursor:default}
+  .etq.en{background:#f3ecff;color:#6a2fc2;cursor:default}
+  .etq.serie{background:transparent;border:1px dashed #cfcfd4;color:var(--gris);cursor:pointer}
+  .acciones{display:flex;flex-direction:column;align-items:flex-end;gap:8px;justify-content:space-between}
+  .iconos{display:flex;gap:6px}
+  .icono{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--linea);background:#fff;display:grid;place-items:center;cursor:pointer;position:relative}
+  .icono:hover{border-color:var(--tinta)}
+  .icono svg{width:17px;height:17px}
+  .icono[aria-pressed="true"]{background:#fff6d6;border-color:#f5c518;color:#b38600}
+  .icono[aria-pressed="true"] svg{fill:currentColor}
+  .menu{position:absolute;right:0;top:44px;background:#fff;border:1px solid var(--linea);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:6px;min-width:190px;z-index:20;display:none;text-align:left}
+  .menu.abierto{display:block}
+  .menu a{display:block;padding:9px 12px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:500}
+  .menu a:hover{background:var(--fondo)}
+  .mini{width:96px;height:96px;border-radius:12px;object-fit:cover;background:#f0f0f2;display:block}
+  .vacio{text-align:center;padding:64px 20px;color:var(--gris)}
+  .vacio strong{display:block;font-size:18px;color:var(--tinta);margin-bottom:6px}
+
+  /* Pie */
+  .cta{margin:48px 0 0;background:#fff;border:1px solid var(--linea);border-radius:20px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .cta h3{font-family:var(--titulos);font-weight:500;text-transform:uppercase;margin:0 0 4px;font-size:22px}
+  .cta p{margin:0;color:var(--gris)}
+  .cta .botones{display:flex;gap:10px;flex-wrap:wrap}
+  .pie{color:var(--gris);font-size:13px;padding:28px 0 40px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  /* Modo incrustado en la web de Startup Valencia */
+  .incrustado .cabecera,.incrustado .portada{display:none}
+  .incrustado body,.incrustado{background:transparent}
+
+  @media (max-width:720px){
+    .evento{grid-template-columns:60px 1fr;gap:14px;padding:14px}
+    .acciones{grid-column:1/-1;flex-direction:row;align-items:center}
+    .mini{display:none}
+    .fecha .num{font-size:24px}
+    .cabecera .btn span{display:none}
+    .filtros{position:static}
+    .fila{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .buscador{grid-column:1/-1}
+    .selector{width:100%;min-width:0;padding-right:30px;background-position:right 10px center;font-size:13px}
+  }
+</style>
+</head>
+<body>
+<header class="cabecera">
+  <div class="envoltorio">
+    <a class="logo" href="https://startupvalencia.org" target="_top">
+      <img src="https://startupvalencia.org/wp-content/uploads/2021/06/Startup-Valencia-Black-01-new-1.svg" alt="Startup Valencia">
+      <span>Agenda tech</span>
+    </a>
+    <a class="btn btn-oscuro" id="suscribir-top" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg><span>Suscribirme al calendario</span></a>
+  </div>
+</header>
+
+<section class="portada">
+  <div class="envoltorio">
+    <h1>Eventos tech en la <em>Comunitat Valenciana</em></h1>
+    <p>Charlas, meetups, hackathons, foros de inversión y networking del ecosistema tech de Valencia, Alicante y Castellón.</p>
+    <div class="meta"><span class="vivo"><i></i><span id="actualizado">Se actualiza cada día</span></span></div>
+  </div>
+</section>
+
+<nav class="filtros" aria-label="Filtros">
+  <div class="envoltorio">
+    <div class="fila">
+      <label class="buscador"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="buscar" type="search" placeholder="Buscar evento, organizador o lugar…" aria-label="Buscar"></label>
+      <select id="f-lugar" class="selector" aria-label="Lugar"><option value="">Todos los lugares</option></select>
+      <select id="f-fecha" class="selector" aria-label="Fecha">
+        <option value="">Cualquier fecha</option><option value="hoy">Hoy</option><option value="semana">Esta semana</option>
+        <option value="7">Próximos 7 días</option><option value="30">Próximos 30 días</option>
+      </select>
+      <select id="f-modalidad" class="selector" aria-label="Modalidad">
+        <option value="">Presencial y online</option><option value="presencial">Presencial</option><option value="online">Online</option>
+      </select>
+      <select id="f-precio" class="selector" aria-label="Precio">
+        <option value="">Gratis y de pago</option><option value="gratis">Gratis</option><option value="pago">De pago</option>
+      </select>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Temáticas"></div>
+  </div>
+</nav>
+
+<main class="envoltorio">
+  <div class="barra">
+    <div class="pestanas" role="tablist">
+      <button class="pestana" role="tab" aria-selected="true" data-vista="agenda">Agenda</button>
+      <button class="pestana" role="tab" aria-selected="false" data-vista="en">En inglés</button>
+      <button class="pestana" role="tab" aria-selected="false" data-vista="guardados">Guardados<b id="n-guardados"></b></button>
+    </div>
+    <div class="resumen"><span id="resumen"></span><button class="limpiar" id="limpiar" hidden>Quitar filtros</button></div>
+  </div>
+  <div id="lista" aria-live="polite"></div>
+
+  <section class="cta">
+    <div>
+      <h3>¿Organizas un evento tech?</h3>
+      <p>Si no aparece aquí, envíanoslo y lo añadimos a la agenda.</p>
+    </div>
+    <div class="botones">
+      <a class="btn btn-azul" id="enviar" href="#" target="_blank" rel="noopener">Envía tu evento</a>
+      <a class="btn btn-borde" id="suscribir" href="#">Suscribirme al calendario</a>
+    </div>
+  </section>
+  <footer class="pie">
+    <span>Hora de Valencia. Las inscripciones se hacen en la web de cada organizador.</span>
+    <span>Una iniciativa de <a href="https://startupvalencia.org" target="_top">Startup Valencia</a></span>
+  </footer>
+</main>
+
+<script>
+/* ─── Configuración ─── */
+const CONFIG = {
+  datos: "data/events.json",
+  ics: "data/events.ics",
+  formularioEnvio: "https://startupvalencia.org/contact/",   // ← cambiar por el formulario "Envía tu evento"
+};
+const TZ = "Europe/Madrid";
+const ICONO = {
+  lugar:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+  org:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2 .7 3.5 2.8 3.5 5.5"/></svg>',
+  online:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>',
+  estrella:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>',
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M12 14v4M10 16h4"/></svg>',
+  flecha:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+};
+
+/* ─── Estado ─── */
+const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+const leer = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } };
+const estado = { vista: "agenda", texto: "", lugar: "", fecha: "", modalidad: "", precio: "", temas: new Set(), series: new Set() };
+let EVENTOS = [], guardados = new Set(leer("sv-guardados", []));
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const norm = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const fmt = (d, o) => new Intl.DateTimeFormat("es-ES", { timeZone: TZ, ...o }).format(d);
+const claveDia = d => fmt(d, { year: "numeric", month: "2-digit", day: "2-digit" }).split("/").reverse().join("-");
+
+if (new URLSearchParams(location.search).has("embed")) document.documentElement.classList.add("incrustado");
+
+/* ─── Carga ─── */
+async function cargar() {
+  let datos = window.__EVENTOS__;
+  if (!datos) {
+    try { datos = await (await fetch(CONFIG.datos, { cache: "no-cache" })).json(); }
+    catch (e) { $("#lista").innerHTML = '<div class="vacio"><strong>No se pudo cargar la agenda</strong>Inténtalo de nuevo en unos minutos.</div>'; return; }
+  }
+  EVENTOS = datos.eventos.map(e => ({ ...e, _ini: new Date(e.inicio), _fin: e.fin ? new Date(e.fin) : null,
+    _txt: norm([e.titulo, e.organizador, e.lugar, e.ciudad, e.descripcion, (e.temas || []).join(" ")].join(" ")) }));
+  const gen = new Date(datos.generado);
+  $("#actualizado").textContent = `${datos.total} eventos · actualizado el ${fmt(gen, { day: "numeric", month: "long" })} a las ${fmt(gen, { hour: "2-digit", minute: "2-digit" })}`;
+  prepararFiltros();
+  pintar();
+}
+
+function prepararFiltros() {
+  // Lugares: provincias y, dentro, ciudades con eventos
+  const porProv = {};
+  EVENTOS.forEach(e => { if (e.provincia) (porProv[e.provincia] ||= new Set()).add(e.ciudad || e.provincia); });
+  const sel = $("#f-lugar");
+  ["Valencia", "Alicante", "Castellón"].filter(p => porProv[p]).forEach(p => {
+    const og = document.createElement("optgroup"); og.label = p;
+    og.innerHTML = `<option value="p:${p}">Toda la provincia de ${p}</option>` +
+      [...porProv[p]].sort((a, b) => a.localeCompare(b, "es")).map(c => `<option value="c:${esc(c)}">${esc(c)}</option>`).join("");
+    sel.appendChild(og);
+  });
+  if (EVENTOS.some(e => e.modalidad === "online")) sel.insertAdjacentHTML("beforeend", '<option value="online">Online</option>');
+  // Temáticas, ordenadas por número de eventos
+  const cuenta = {};
+  EVENTOS.forEach(e => (e.temas || []).forEach(t => cuenta[t] = (cuenta[t] || 0) + 1));
+  $("#chips").innerHTML = Object.entries(cuenta).sort((a, b) => b[1] - a[1])
+    .map(([t]) => `<button class="chip" aria-pressed="false" data-tema="${esc(t)}">${esc(t)}</button>`).join("");
+  const ics = new URL(CONFIG.ics, location.href).href;
+  const webcal = ics.replace(/^https?:/, "webcal:");
+  ["#suscribir", "#suscribir-top"].forEach(s => $(s).href = webcal);
+  $("#enviar").href = CONFIG.formularioEnvio;
+}
+
+/* ─── Filtrado ─── */
+function filtrar() {
+  const ahora = new Date(), hoy = claveDia(ahora);
+  let lim = null;
+  if (estado.fecha === "7" || estado.fecha === "30") lim = new Date(ahora.getTime() + estado.fecha * 864e5);
+  if (estado.fecha === "semana") { const d = new Date(ahora); const dow = (d.getDay() + 6) % 7; d.setDate(d.getDate() + (6 - dow)); d.setHours(23, 59, 59); lim = d; }
+  const palabras = norm(estado.texto).split(/\s+/).filter(Boolean);
+  const lista = EVENTOS.filter(e => {
+    const fin = e._fin || new Date(e._ini.getTime() + 2 * 36e5);
+    if (fin < ahora) return false;
+    if (estado.vista === "guardados" && !guardados.has(e.id)) return false;
+    if (estado.vista === "en" && e.idioma !== "en") return false;
+    if (estado.fecha === "hoy" && claveDia(e._ini) !== hoy) return false;
+    if (lim && e._ini > lim) return false;
+    if (estado.lugar === "online" && e.modalidad !== "online") return false;
+    if (estado.lugar.startsWith("p:") && e.provincia !== estado.lugar.slice(2)) return false;
+    if (estado.lugar.startsWith("c:") && e.ciudad !== estado.lugar.slice(2)) return false;
+    if (estado.modalidad && e.modalidad !== estado.modalidad) return false;
+    if (estado.precio === "gratis" && e.gratis !== true) return false;
+    if (estado.precio === "pago" && e.gratis !== false) return false;
+    if (estado.temas.size && !(e.temas || []).some(t => estado.temas.has(t))) return false;
+    if (palabras.length && !palabras.every(p => e._txt.includes(p))) return false;
+    return true;
+  });
+  // Eventos que se repiten: solo la próxima fecha (salvo que se pida ver todas)
+  const vistas = {};
+  return lista.filter(e => {
+    if (!e.serie || estado.series.has(e.serie) || estado.vista === "guardados") return true;
+    vistas[e.serie] = (vistas[e.serie] || 0) + 1;
+    return vistas[e.serie] === 1;
+  });
+}
+
+/* ─── Pintado ─── */
+function enlaceGoogle(e) {
+  const f = d => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const fin = e._fin || new Date(e._ini.getTime() + 2 * 36e5);
+  const fechas = e.todo_el_dia ? `${claveDia(e._ini).replace(/-/g, "")}/${claveDia(new Date(e._ini.getTime() + 864e5)).replace(/-/g, "")}` : `${f(e._ini)}/${f(fin)}`;
+  const p = new URLSearchParams({ action: "TEMPLATE", text: e.titulo, dates: fechas, ctz: TZ,
+    details: `${e.descripcion || ""}\n\n${e.url || ""}`, location: [e.lugar, e.direccion || e.ciudad].filter(Boolean).join(", ") });
+  return "https://calendar.google.com/calendar/render?" + p;
+}
+function descargarIcs(e) {
+  const f = d => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const fin = e._fin || new Date(e._ini.getTime() + 2 * 36e5);
+  const l = s => String(s || "").replace(/[\\,;]/g, m => "\\" + m).replace(/\n/g, "\\n");
+  const txt = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Startup Valencia//Agenda tech//ES", "BEGIN:VEVENT",
+    `UID:${e.id}@startupvalencia.org`, `DTSTAMP:${f(new Date())}`,
+    e.todo_el_dia ? `DTSTART;VALUE=DATE:${claveDia(e._ini).replace(/-/g, "")}` : `DTSTART:${f(e._ini)}`,
+    e.todo_el_dia ? "" : `DTEND:${f(fin)}`, `SUMMARY:${l(e.titulo)}`,
+    `LOCATION:${l([e.lugar, e.ciudad].filter(Boolean).join(", "))}`, `URL:${e.url || ""}`,
+    `DESCRIPTION:${l((e.descripcion || "") + "\n\n" + (e.url || ""))}`, "END:VEVENT", "END:VCALENDAR"].filter(Boolean).join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar" }));
+  a.download = (e.titulo.slice(0, 40).replace(/[^\w\- ]+/g, "").trim() || "evento") + ".ics";
+  a.click();
+}
+
+function tarjeta(e) {
+  const hora = e.sin_hora ? "Ver horario" : e.todo_el_dia ? "Todo el día" : fmt(e._ini, { hour: "2-digit", minute: "2-digit" });
+  const lugar = e.modalidad === "online"
+    ? `<span>${ICONO.online}Online</span>`
+    : (e.lugar || e.ciudad) ? `<span>${ICONO.lugar}${esc([e.lugar, e.ciudad].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(" · "))}</span>` : "";
+  const org = e.organizador ? `<span>${ICONO.org}${esc(e.organizador)}</span>` : "";
+  const precio = e.gratis === true ? '<span class="etq gratis">Gratis</span>' : e.gratis === false ? `<span class="etq pago">${esc(e.precio || "De pago")}</span>` : "";
+  const otras = EVENTOS.filter(x => x.serie && x.serie === e.serie && x.id !== e.id && x._ini > e._ini);
+  const serie = e.serie && otras.length && !estado.series.has(e.serie)
+    ? `<button class="etq serie" data-serie="${e.serie}">Se repite · ver ${otras.length} fechas más</button>` : "";
+  const guard = guardados.has(e.id);
+  return `<article class="evento">
+    <div class="fecha" aria-hidden="true"><div class="mes">${fmt(e._ini, { month: "short" }).replace(".", "")}</div><div class="num">${fmt(e._ini, { day: "numeric" })}</div><div class="hora">${hora}</div></div>
+    <div class="cuerpo">
+      <h3>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.titulo)}</a>` : esc(e.titulo)}</h3>
+      <div class="linea-meta">${org}${lugar}</div>
+      ${e.descripcion ? `<p class="desc">${esc(e.descripcion)}</p>` : ""}
+      <div class="etiquetas">${precio}${e.modalidad === "online" ? '<span class="etq online">Online</span>' : ""}${e.idioma === "en" ? '<span class="etq en">En inglés</span>' : ""}
+        ${(e.temas || []).map(t => `<button class="etq" data-tema="${esc(t)}">${esc(t)}</button>`).join("")}${serie}</div>
+    </div>
+    <div class="acciones">
+      <div class="iconos">
+        <button class="icono" data-guardar="${e.id}" aria-pressed="${guard}" title="${guard ? "Quitar de guardados" : "Guardar"}" aria-label="Guardar">${ICONO.estrella}</button>
+        <div style="position:relative"><button class="icono" data-menu="${e.id}" title="Añadir a mi calendario" aria-label="Añadir a mi calendario">${ICONO.cal}</button>
+          <div class="menu" id="menu-${e.id}"><a href="${enlaceGoogle(e)}" target="_blank" rel="noopener">Google Calendar</a><a href="#" data-ics="${e.id}">Apple / Outlook (.ics)</a></div></div>
+      </div>
+      ${e.url ? `<a class="btn btn-azul" href="${esc(e.url)}" target="_blank" rel="noopener">Más info ${ICONO.flecha}</a>` : ""}
+    </div>
+  </article>`;
+}
+
+function pintar() {
+  const lista = filtrar();
+  const hayFiltros = estado.texto || estado.lugar || estado.fecha || estado.modalidad || estado.precio || estado.temas.size;
+  $("#limpiar").hidden = !hayFiltros;
+  $("#resumen").textContent = lista.length === 1 ? "1 evento" : `${lista.length} eventos`;
+  $("#n-guardados").textContent = guardados.size ? guardados.size : "";
+  document.querySelectorAll(".selector").forEach(s => s.classList.toggle("activo", !!s.value));
+  if (!lista.length) {
+    $("#lista").innerHTML = estado.vista === "guardados" && !guardados.size
+      ? '<div class="vacio"><strong>Aún no has guardado eventos</strong>Pulsa la estrella de un evento para tenerlo aquí.</div>'
+      : '<div class="vacio"><strong>No hay eventos con estos filtros</strong>Prueba a quitar algún filtro o a buscar otra cosa.</div>';
+    return avisarAltura();
+  }
+  const hoy = claveDia(new Date()), manana = claveDia(new Date(Date.now() + 864e5));
+  const grupos = new Map();
+  lista.forEach(e => { const k = claveDia(e._ini); if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(e); });
+  $("#lista").innerHTML = [...grupos].map(([k, evs]) => {
+    const d = evs[0]._ini;
+    const nombre = k === hoy ? "Hoy" : k === manana ? "Mañana" : fmt(d, { weekday: "long" });
+    return `<section class="dia"><h2>${nombre} <small>${fmt(d, { day: "numeric", month: "long", year: d.getFullYear() !== new Date().getFullYear() ? "numeric" : undefined })}</small></h2>${evs.map(tarjeta).join("")}</section>`;
+  }).join("");
+  avisarAltura();
+}
+
+/* Altura para el iframe de WordPress */
+function avisarAltura() {
+  if (window.parent !== window) requestAnimationFrame(() => window.parent.postMessage({ tipo: "sv-agenda-altura", altura: document.documentElement.scrollHeight }, "*"));
+}
+window.addEventListener("resize", avisarAltura);
+
+/* ─── Eventos de la interfaz ─── */
+let t;
+$("#buscar").addEventListener("input", ev => { clearTimeout(t); t = setTimeout(() => { estado.texto = ev.target.value; pintar(); }, 150); });
+[["#f-lugar", "lugar"], ["#f-fecha", "fecha"], ["#f-modalidad", "modalidad"], ["#f-precio", "precio"]]
+  .forEach(([s, k]) => $(s).addEventListener("change", ev => { estado[k] = ev.target.value; pintar(); }));
+$("#limpiar").addEventListener("click", () => {
+  Object.assign(estado, { texto: "", lugar: "", fecha: "", modalidad: "", precio: "" }); estado.temas.clear();
+  $("#buscar").value = ""; document.querySelectorAll(".selector").forEach(s => s.value = "");
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "false")); pintar();
+});
+document.querySelectorAll(".pestana").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".pestana").forEach(x => x.setAttribute("aria-selected", x === b));
+  estado.vista = b.dataset.vista; pintar();
+}));
+document.addEventListener("click", ev => {
+  const el = ev.target.closest("[data-tema],[data-guardar],[data-menu],[data-ics],[data-serie]");
+  document.querySelectorAll(".menu.abierto").forEach(m => { if (!el || !el.dataset.menu || m.id !== "menu-" + el.dataset.menu) m.classList.remove("abierto"); });
+  if (!el) return;
+  if (el.dataset.tema) {
+    const tema = el.dataset.tema;
+    estado.temas.has(tema) ? estado.temas.delete(tema) : estado.temas.add(tema);
+    document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", estado.temas.has(c.dataset.tema)));
+    pintar();
+  } else if (el.dataset.guardar) {
+    const id = el.dataset.guardar; guardados.has(id) ? guardados.delete(id) : guardados.add(id);
+    guardar("sv-guardados", [...guardados]); pintar();
+  } else if (el.dataset.menu) {
+    $("#menu-" + el.dataset.menu).classList.toggle("abierto");
+  } else if (el.dataset.ics) {
+    ev.preventDefault(); descargarIcs(EVENTOS.find(x => x.id === el.dataset.ics));
+  } else if (el.dataset.serie) {
+    estado.series.add(el.dataset.serie); pintar();
+  }
+});
+
+cargar();
+</script>
+</body>
+</html>
