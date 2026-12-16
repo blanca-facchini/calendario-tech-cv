@@ -117,7 +117,7 @@ TEMAS = {
         "marketing digital", "ecommerce", "e-commerce", "comercio electronico", "marketplace", r"\bseo\b", "saas",
     ],
     "Tecnología e innovación": [
-        "tecnolog", r"\btech\b", "technology", "innovaci", "innovation", "digital", "transformacion digital", "hackathon",
+        "tecnolog", r"\btech\b", "technology", "innovaci", "innovation", r"\bdigital\b(?!\s+nomad)", "transformacion digital", "hackathon",
         "fintech", "healthtech", "proptech", "edtech", "smart city", "automatiza",
     ],
 }
@@ -137,7 +137,7 @@ NEGATIVAS = [
     "ritual", "apegos", "toastmasters", "oratoria", "public speaking", "inmobiliari", "real estate", "fiesta",
     "party", "secret santa", "cata de vino", "vino", "curso gratuito", "curso online gratuito", "titulo oficial",
     "alumni reunion", "almacen de productos quimicos", "contabilidad", "auditoria medioambiental", "cuentacuentos",
-    "cuentina", "concierto", "dj ", "teatro", "psicoterapia", "coaching de vida", "job fair", "feria de empleo",
+    "cuentina", "concierto", "property", "propiedades", "free coworking", "coworking day", "coworking session", "dj ", "teatro", "psicoterapia", "coaching de vida", "job fair", "feria de empleo",
 ]
 
 

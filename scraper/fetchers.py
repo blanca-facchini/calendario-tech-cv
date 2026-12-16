@@ -95,6 +95,9 @@ def a_datetime(v) -> tuple[datetime | None, bool]:
     except ValueError:
         d = dtparser.parse(s)
     todo_dia = len(s) <= 10  # "2026-12-29"
+    # "2027-02-04T00:00:00Z" suele ser una fecha sin hora: se trata como día completo en hora de Valencia
+    if not todo_dia and d.tzinfo and d.utcoffset() == timedelta(0) and (d.hour, d.minute, d.second) == (0, 0, 0):
+        return datetime(d.year, d.month, d.day, tzinfo=TZ), True
     return (d if d.tzinfo else d.replace(tzinfo=TZ)), todo_dia
 
 
@@ -297,7 +300,9 @@ def leer_jsonld(fuente: dict, desde, hasta) -> list[dict]:
         if isinstance(org, list):
             org = org[0] if org else None
         inicio, todo_dia = a_datetime(e.get("startDate"))
-        fin, _ = a_datetime(e.get("endDate"))
+        fin, fin_dia = a_datetime(e.get("endDate"))
+        if fin and fin_dia:
+            fin = fin + timedelta(days=1) - timedelta(seconds=1)  # fin del último día
         if todo_dia and fin and fin.date() == inicio.date():
             fin = None
         partes = [dirc.get("streetAddress"), dirc.get("postalCode"), dirc.get("addressLocality")]

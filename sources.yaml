@@ -84,12 +84,11 @@ fuentes:
   - {nombre: Hackerspace Valencia,  tipo: meetup_grupo, grupo: hackerspace-valencia,  confianza: alta}
   - {nombre: Alicante Tech Vibes,   tipo: meetup_grupo, grupo: alicante-tech-vibes,   confianza: normal}
 
-  # ── Eventbrite ──
-  - {nombre: Eventbrite – Tech Valencia,   tipo: eventbrite, url: "https://www.eventbrite.es/d/spain--valencia/tech--events/",   confianza: normal}
-  - {nombre: Eventbrite – Ciencia y tecnología Valencia, tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--valencia/science-and-tech/", confianza: normal}
-  - {nombre: Eventbrite – Startups Valencia, tipo: eventbrite, url: "https://www.eventbrite.es/d/spain--valencia/startups--events/", confianza: normal}
-  - {nombre: Eventbrite – Tech Alicante,   tipo: eventbrite, url: "https://www.eventbrite.es/d/spain--alicante/tech--events/",   confianza: normal}
-  - {nombre: Eventbrite – Tech Castellón,  tipo: eventbrite, url: "https://www.eventbrite.es/d/spain--castell%C3%B3n-de-la-plana/tech--events/", confianza: normal}
+  # ── Eventbrite (páginas /b/: las de búsqueda /d/ bloquean a GitHub) ──
+  - {nombre: Eventbrite – Ciencia y tecnología Valencia,  tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--valencia/science-and-tech/", confianza: normal}
+  - {nombre: Eventbrite – Negocios Valencia,              tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--valencia/business/",         confianza: normal}
+  - {nombre: Eventbrite – Ciencia y tecnología Alicante,  tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--alicante/science-and-tech/", confianza: normal}
+  - {nombre: Eventbrite – Ciencia y tecnología Castellón, tipo: eventbrite, url: "https://www.eventbrite.es/b/spain--castellon-de-la-plana/science-and-tech/", confianza: normal}
 
   # ── Webs de organizadores (si publican datos schema.org) ──
   - {nombre: dev.events – Valencia, tipo: web, url: "https://dev.events/EU/ES/Valencia/tech", confianza: alta}
@@ -105,3 +104,4 @@ excluir:
   - Startup Grind
   - Tech Barcelona
   - Elevating Your Potential   # serie de networking genérico que satura Eventbrite
+  - eXpgo                      # masterclasses de una inmobiliaria
