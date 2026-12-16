@@ -7,21 +7,31 @@ from __future__ import annotations
 
 import json
 import sys
+from datetime import datetime
 from pathlib import Path
 
-# Fuentes "agregadoras": si pasan varios días sin traer nada, probablemente han cambiado su web
-AGREGADORAS = {"ical", "luma_cercanos", "meetup_buscar", "eventbrite"}
-DIAS_AVISO = 5
+DIAS_FALLO = 2         # una fuente que da error durante 2 días seguidos
+DIAS_SIN_EVENTOS = 10  # una fuente que tenía eventos y lleva 10 días sin traer ninguno
+
+
+def dias_desde(iso: str | None, ahora: datetime) -> float | None:
+    return (ahora - datetime.fromisoformat(iso)).total_seconds() / 86400 if iso else None
 
 
 def main() -> int:
     estado = json.loads((Path(__file__).resolve().parent.parent / "data" / "estado.json").read_text(encoding="utf-8"))
+    ahora = datetime.fromisoformat(estado["generado"])
     problemas = []
     for f in estado["fuentes"]:
-        if not f["ok"] and f["dias_sin_eventos"] >= 2:
-            problemas.append(f"✗ {f['nombre']}: falla desde hace {f['dias_sin_eventos']} días → {f['error']}")
-        elif f["tipo"] in AGREGADORAS and f["dias_sin_eventos"] >= DIAS_AVISO:
-            problemas.append(f"⚠ {f['nombre']}: lleva {f['dias_sin_eventos']} días sin traer eventos")
+        if not f["ok"]:
+            d = dias_desde(f.get("primer_fallo"), ahora) or 0
+            if d >= DIAS_FALLO:
+                problemas.append(f"✗ {f['nombre']}: falla desde hace {d:.0f} días → {f['error']}")
+        else:
+            d = dias_desde(f.get("ultima_vez_con_eventos"), ahora)
+            # Solo avisa si la fuente ha tenido eventos alguna vez (una comunidad pequeña puede estar vacía)
+            if d is not None and d >= DIAS_SIN_EVENTOS and f["tipo"] in {"luma_cercanos", "meetup_buscar", "eventbrite", "ical"}:
+                problemas.append(f"⚠ {f['nombre']}: lleva {d:.0f} días sin traer eventos; puede que haya cambiado su web")
     if problemas:
         print("Fuentes que necesitan revisión:\n" + "\n".join(problemas))
         print("\nQué hacer: abre sources.yaml y revisa la URL de esa fuente, o desactívala con 'activa: false'.")

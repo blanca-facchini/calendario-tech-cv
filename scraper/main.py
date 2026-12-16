@@ -88,15 +88,17 @@ def main(config: Path | None = None, datos: Path | None = None) -> int:
             n = len(crudos)
             estado.append({
                 "nombre": nombre, "tipo": tipo, "ok": True, "eventos": n, "error": None,
-                "dias_sin_eventos": 0 if n else prev.get("dias_sin_eventos", 0) + 1,
+                "ultima_vez_ok": ahora.isoformat(),
                 "ultima_vez_con_eventos": ahora.isoformat() if n else prev.get("ultima_vez_con_eventos"),
+                "primer_fallo": None,
             })
             print(f"   {n} eventos")
         except Exception as e:  # noqa: BLE001
             estado.append({
                 "nombre": nombre, "tipo": tipo, "ok": False, "eventos": 0, "error": str(e)[:300],
-                "dias_sin_eventos": prev.get("dias_sin_eventos", 0) + 1,
+                "ultima_vez_ok": prev.get("ultima_vez_ok"),
                 "ultima_vez_con_eventos": prev.get("ultima_vez_con_eventos"),
+                "primer_fallo": prev.get("primer_fallo") if not prev.get("ok", True) and prev.get("primer_fallo") else ahora.isoformat(),
             })
             print(f"   ✗ ERROR: {e}")
             continue
